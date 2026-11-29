@@ -1,0 +1,28 @@
+{
+  "reviews": [
+    {
+      "id": "2026-11-23",
+      "week": "23–27 November 2026",
+      "created": "29 November 2026, 17:05",
+      "headline": "A small losing week (−$91). You traded with the trend, but two of your three trades broke your own risk rules.",
+      "stats": { "trades": 3, "wins": 1, "losses": 2, "net": -91.34, "best": 5.60, "worst": -65.50 },
+      "worked": [
+        "All three trades were sells, which matched the downtrend. You weren’t fighting the market.",
+        "Wednesday’s 0.50-lot sell was a proper trade: stop and target set before entry, about $65 risk for 1.9:1. It lost, but the plan was right. That’s the kind of trade that passes challenges.",
+        "Only 3 trades all week. You didn’t overtrade."
+      ],
+      "didnt": [
+        "Tuesday’s sell (0.24 lots) had a 43-pip stop, so it risked about $103. That’s almost double your $60. You closed it early on Thursday for −$31, but the risk was too big from the start.",
+        "Wednesday’s 0.80-lot sell had no stop loss and no target. You closed it after 5 minutes for +1.2 pips. The $4 commission took more than a third of the profit, and with no stop, one spike could have done real damage.",
+        "On Wednesday you opened the second trade 3 minutes after the first. Your days with more than one trade have usually ended red."
+      ],
+      "advice": [
+        "Set the stop loss and take profit before you click buy or sell. No stop, no trade.",
+        "Work out your lots from the stop: lots = 60 ÷ (stop in pips × 10). A 15-pip stop means 0.40 lots.",
+        "One good setup a day. If you take a trade, you’re done for the day, win or lose.",
+        "Aim for 2:1 and let it hit TP or SL. At $60 risk, each win is about $120."
+      ],
+      "focus": "You need $391 more to pass Phase 2. That’s about 4 clean wins at $60 risk and 2:1. Keep each trade simple: stop, target, $60, walk away."
+    }
+  ]
+}
