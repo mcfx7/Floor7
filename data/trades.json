@@ -1,5 +1,5 @@
 {
-  "updated": "29 November 2026, 16:05",
+  "updated": "1 December 2026, 10:45",
   "account": {
     "name": "FundedNext Stellar 2-Step",
     "size": 6000,
@@ -10,7 +10,7 @@
     "minDays": 5,
     "riskPct": 1,
     "since": "2026-11-24",
-    "balance": 5908.77,
+    "balance": 5843.97,
     "passed": [
       {
         "phase": "Phase 1",
@@ -20,6 +20,20 @@
     ]
   },
   "trades": [
+    {
+      "id": "298565231",
+      "date": "2026-11-30",
+      "dir": "buy",
+      "lots": 0.8,
+      "entry": 1.0921,
+      "sl": 1.0914,
+      "tp": 1.0936,
+      "exit": 1.09134,
+      "result": "sl",
+      "pnl": -64.8,
+      "phase": "Phase 2",
+      "note": "Hit SL (filled 0.6 pips past it) after 26 minutes. Good plan: 7-pip stop, about $56 risk for 2.1:1. MT5 loss $60.80 plus $4.00 commission. Synced from FundedNext."
+    },
     {
       "id": "297021667",
       "date": "2026-11-26",
@@ -63,7 +77,7 @@
       "note": "Quick trade, closed after 5 minutes (+1.2 pips). No stop or target set. MT5 profit $9.60 minus $4.00 commission. Synced from FundedNext."
     },
     {
-      "id": "2026-11-19-3",
+      "id": "2026-11-19-4",
       "date": "2026-11-19",
       "dir": "sell",
       "lots": 2.35,
@@ -77,7 +91,7 @@
       "note": "Win (+8.7 pips). MT5 profit $204.45 minus $11.75 commission. Passed Phase 1."
     },
     {
-      "id": "2026-11-19-4",
+      "id": "2026-11-19-5",
       "date": "2026-11-19",
       "dir": "sell",
       "lots": 2.35,
@@ -91,7 +105,7 @@
       "note": "Win (+8.8 pips). MT5 profit $206.80 minus $11.75 commission."
     },
     {
-      "id": "2026-11-19-5",
+      "id": "2026-11-19-6",
       "date": "2026-11-19",
       "dir": "buy",
       "lots": 2.35,
@@ -105,7 +119,7 @@
       "note": "Closed flat (+0.3 pips). MT5 profit $7.05 minus $11.75 commission."
     },
     {
-      "id": "2026-11-18-6",
+      "id": "2026-11-18-7",
       "date": "2026-11-18",
       "dir": "sell",
       "lots": 0.69,
@@ -119,7 +133,7 @@
       "note": "Loss (-11.1 pips). MT5 loss $76.59 plus $3.45 commission."
     },
     {
-      "id": "2026-11-17-7",
+      "id": "2026-11-17-8",
       "date": "2026-11-17",
       "dir": "sell",
       "lots": 0.35,
@@ -133,7 +147,7 @@
       "note": "Win (+34.3 pips). MT5 profit $120.05, minus $1.75 commission, plus $0.04 swap."
     },
     {
-      "id": "2026-11-09-8",
+      "id": "2026-11-09-9",
       "date": "2026-11-09",
       "dir": "buy",
       "lots": 0.38,
@@ -147,7 +161,7 @@
       "note": "Win (+15.4 pips). MT5 profit $58.52 minus $1.90 commission. Stop and target not shown in the screenshot."
     },
     {
-      "id": "2026-11-09-9",
+      "id": "2026-11-09-10",
       "date": "2026-11-09",
       "dir": "sell",
       "lots": 0.27,
@@ -161,7 +175,7 @@
       "note": "Closed flat. MT5 loss $0.27, minus $1.35 commission, plus $0.03 swap."
     },
     {
-      "id": "2026-11-04-10",
+      "id": "2026-11-04-11",
       "date": "2026-11-04",
       "dir": "buy",
       "lots": 0.32,
@@ -175,7 +189,7 @@
       "note": "Second buy of the day. Wider 20-pip stop with smaller lots ($64 risk, about 1.9:1). Hit SL. MT5 loss $64.00 plus $1.60 commission."
     },
     {
-      "id": "2026-11-04-11",
+      "id": "2026-11-04-12",
       "date": "2026-11-04",
       "dir": "buy",
       "lots": 1.22,
@@ -189,7 +203,7 @@
       "note": "Hit SL (filled 0.2 pips past it). Big lot size with a tight 6-pip stop. MT5 loss $76.86 plus $6.10 commission."
     },
     {
-      "id": "2026-10-28-12",
+      "id": "2026-10-28-13",
       "date": "2026-10-28",
       "dir": "sell",
       "lots": 0.47,
@@ -203,7 +217,7 @@
       "note": "Opened 27 Oct, held overnight and hit TP early on 28 Oct. MT5 profit $120.32, plus $0.05 swap, minus $2.35 commission."
     },
     {
-      "id": "2026-10-22-13",
+      "id": "2026-10-22-14",
       "date": "2026-10-22",
       "dir": "sell",
       "lots": 0.33,
@@ -217,7 +231,7 @@
       "note": "Closed early for a small loss (-1.3 pips). MT5 loss $4.29 plus $1.65 commission. Stop and target not shown in the screenshot."
     },
     {
-      "id": "2026-10-20-14",
+      "id": "2026-10-20-15",
       "date": "2026-10-20",
       "dir": "sell",
       "lots": 0.68,
@@ -231,7 +245,7 @@
       "note": "Sell after the pullback into the drop. Hit SL. MT5 loss $69.36 plus $3.40 commission."
     },
     {
-      "id": "2026-10-19-15",
+      "id": "2026-10-19-16",
       "date": "2026-10-19",
       "dir": "sell",
       "lots": 0.35,
@@ -245,7 +259,7 @@
       "note": "Unplanned trade (gambled). Hit SL. MT5 loss $28.70 plus $1.75 commission."
     },
     {
-      "id": "2026-10-19-16",
+      "id": "2026-10-19-17",
       "date": "2026-10-19",
       "dir": "sell",
       "lots": 0.35,
@@ -259,7 +273,7 @@
       "note": "Unplanned trade (gambled). Closed flat. MT5 profit $1.75 minus $1.75 commission."
     },
     {
-      "id": "2026-10-16-17",
+      "id": "2026-10-16-18",
       "date": "2026-10-16",
       "dir": "buy",
       "lots": 0.42,
@@ -273,7 +287,7 @@
       "note": "Second buy, same FVG setup. Hit SL. MT5 loss $61.32 plus $2.10 commission."
     },
     {
-      "id": "2026-10-16-18",
+      "id": "2026-10-16-19",
       "date": "2026-10-16",
       "dir": "buy",
       "lots": 0.56,
@@ -287,7 +301,7 @@
       "note": "First buy. Closed at 1.12467 (-3.3 pips) just after the second buy stopped out. MT5 loss $18.48 plus $2.80 commission."
     },
     {
-      "id": "2026-10-13-19",
+      "id": "2026-10-13-20",
       "date": "2026-10-13",
       "dir": "sell",
       "lots": 0.24,
@@ -301,7 +315,7 @@
       "note": "Unplanned trade. Exited early once I realised (+2.5 pips). MT5 profit $6.00 minus $1.20 commission."
     },
     {
-      "id": "2026-10-08-20",
+      "id": "2026-10-08-21",
       "date": "2026-10-08",
       "dir": "sell",
       "lots": 0.83,
@@ -315,7 +329,7 @@
       "note": "Hit TP. Stop tightened from 1.12044 to 1.12008 ($60 risk) for 2:1. MT5 profit $120.35 minus $4.15 commission."
     },
     {
-      "id": "2026-10-07-21",
+      "id": "2026-10-07-22",
       "date": "2026-10-07",
       "dir": "sell",
       "lots": 0.83,
@@ -329,7 +343,7 @@
       "note": "Entered late. Closed just before TP (+10.3 pips). MT5 profit $85.49 minus $4.15 commission. Together with 30 Sep: +$115.44."
     },
     {
-      "id": "2026-09-30-22",
+      "id": "2026-09-30-23",
       "date": "2026-09-30",
       "dir": "sell",
       "lots": 0.22,
