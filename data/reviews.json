@@ -1,11 +1,50 @@
 {
   "reviews": [
     {
+      "id": "2026-11-30",
+      "week": "30 November – 4 December 2026",
+      "created": "5 December 2026, 09:40",
+      "headline": "Your best week of Phase 2 (+$257). Two winning sells on Wednesday and Thursday took you to $6,166, just $134 from passing.",
+      "stats": {
+        "trades": 3,
+        "wins": 2,
+        "losses": 1,
+        "net": 257.48,
+        "best": 208.32,
+        "worst": -64.8
+      },
+      "worked": [
+        "Wednesday’s 0.28-lot sell was a textbook trade. You set a 22-pip stop ($61 risk) and a 41-pip target, then left it alone for nearly 24 hours until it hit the target for +$114. That’s how Phase 2 gets passed.",
+        "Every trade this week had a stop loss and a take profit. That’s a big step up from last week’s trade with no stop.",
+        "Monday’s buy was well planned too: about $56 risk for 2.1:1. It got stopped out in 26 minutes for −$65, but a good plan that loses is still a good trade.",
+        "You opened only one new trade each day you traded (Monday, Wednesday, Thursday). No piling in."
+      ],
+      "didnt": [
+        "Thursday’s sell was 0.84 lots, three times the size of Wednesday’s winner. At that size each pip is worth $8.40, so a $60 risk only leaves room for a 7-pip stop. It won $208, but big lots with a tight stop is the setup that has hurt you before.",
+        "On Thursday you opened that 0.84-lot sell while Wednesday’s 0.28-lot sell was still running. Two sells on EURUSD at once is really one bigger bet, and your total risk was well over $60.",
+        "Thursday’s win was much bigger than planned. That was luck on top of a good idea, so don’t let it reset what feels like a normal lot size."
+      ],
+      "advice": [
+        "Work out the lot size from the stop every time: $60 ÷ (stop in pips × $10). A 20-pip stop means 0.30 lots.",
+        "Only one trade open at a time. If a trade is still running, the next idea waits.",
+        "Copy Wednesday: plan it, set stop and target, then walk away and let it play out.",
+        "You only need about one more good trade. Don’t rush it. Wait for a clean setup, and skip days with big news."
+      ],
+      "focus": "You’re at $6,166, so you need $134 more to reach $6,300. That’s about one or two 2:1 wins at $60 risk. One calm, normal-sized trade at a time."
+    },
+    {
       "id": "2026-11-23",
       "week": "23–27 November 2026",
       "created": "29 November 2026, 17:05",
       "headline": "A small losing week (−$91). You traded with the trend, but two of your three trades broke your own risk rules.",
-      "stats": { "trades": 3, "wins": 1, "losses": 2, "net": -91.34, "best": 5.60, "worst": -65.50 },
+      "stats": {
+        "trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "net": -91.34,
+        "best": 5.6,
+        "worst": -65.5
+      },
       "worked": [
         "All three trades were sells, which matched the downtrend. You weren’t fighting the market.",
         "Wednesday’s 0.50-lot sell was a proper trade: stop and target set before entry, about $65 risk for 1.9:1. It lost, but the plan was right. That’s the kind of trade that passes challenges.",
